@@ -1,3 +1,8 @@
+/*
+Language: C
+Level: Easy
+You are welcome to give suggestions to add more functionality to this simple project */
+
 #include <stdio.h>
 #include <string.h>
 
